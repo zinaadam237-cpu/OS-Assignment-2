@@ -1,0 +1,39 @@
+Assignment 2 - Answers
+OS
+
+Exercise 1: Process Creation using fork()
+- fork() make a child process from parent process
+
+Exercise 2: Background Process Management
+- sleep runs a process for specified time
+- & runs process in the background
+- jobs displays background jobs
+
+
+Exercise 3: Finding and Terminating a Process
+- ps aux displays running processes, grep sleep searches for sleep process
+- PID identifies the process
+- kill PID terminates the selected process
+
+
+Exercise 4: Pausing and Resuming
+- kill -STOP PID pauses a running process
+- kill -CONT PID resumes a stopped process
+- We use these commands to control the execution of a process
+
+
+Exercise 5: Linking Multiple C Files
+- file1.c contains the hello() function
+- file2.c calls the hello() function
+- GCC links both source files together to create one executable program
+- The executable program displays : Hello from file1!
+
+
+Exercise 6: Loading Programs
+- compiled and executed.
+- ldd command displays the shared libraries
+- dynamic loader loads the required shared libraries 
+
+The Linker combines files and libraries to create an executable program
+
+The Loader loads an executable program into memory and preparing it for execution
